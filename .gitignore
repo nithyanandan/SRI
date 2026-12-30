@@ -1,0 +1,62 @@
+# ---- Archives / compressed files ----
+*.tar
+*.tar.gz
+*.tgz
+*.tar.bz2
+*.tar.bzip2
+*.tbz2
+*.bz2
+*.bzip2
+*.tar.xz
+*.txz
+*.xz
+*.gz
+*.zip
+*.7z
+*.rar
+*.zst
+
+# ---- Large data files ----
+*.fits
+*.edf
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+.env
+
+# ---- Editors / IDEs ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+\#*\#
+.#*
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Logs ----
+*.log
+nohup.out
+*.out
